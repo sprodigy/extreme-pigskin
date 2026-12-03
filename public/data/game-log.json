@@ -16079,7 +16079,7 @@
     "team2": "Derek Green",
     "team2Score": 136.76,
     "gameType": "R",
-    "finalSeeding": 1
+    "finalSeeding": 0
   },
   {
     "gameId": 1463,
@@ -16090,7 +16090,7 @@
     "team2": "Dae Shin",
     "team2Score": 84.78,
     "gameType": "R",
-    "finalSeeding": 2
+    "finalSeeding": 0
   },
   {
     "gameId": 1464,
@@ -16101,7 +16101,7 @@
     "team2": "Kurt Seiser",
     "team2Score": 148.98,
     "gameType": "R",
-    "finalSeeding": 3
+    "finalSeeding": 0
   },
   {
     "gameId": 1465,
@@ -16112,7 +16112,7 @@
     "team2": "Wes Archer",
     "team2Score": 121.8,
     "gameType": "R",
-    "finalSeeding": 4
+    "finalSeeding": 0
   },
   {
     "gameId": 1466,
@@ -16123,7 +16123,7 @@
     "team2": "Alex Milak",
     "team2Score": 125.4,
     "gameType": "R",
-    "finalSeeding": 5
+    "finalSeeding": 0
   },
   {
     "gameId": 1467,
@@ -16134,7 +16134,7 @@
     "team2": "Rich Stomski",
     "team2Score": 195.92,
     "gameType": "R",
-    "finalSeeding": 6
+    "finalSeeding": 0
   },
   {
     "gameId": 1468,
@@ -16145,7 +16145,7 @@
     "team2": "Jon Stomski",
     "team2Score": 190.76,
     "gameType": "R",
-    "finalSeeding": 7
+    "finalSeeding": 0
   },
   {
     "gameId": 1469,
@@ -16156,7 +16156,7 @@
     "team2": "Paul Scheidel",
     "team2Score": 142.16,
     "gameType": "R",
-    "finalSeeding": 8
+    "finalSeeding": 0
   },
   {
     "gameId": 1470,
@@ -16167,7 +16167,7 @@
     "team2": "Andrew Page",
     "team2Score": 88.02,
     "gameType": "R",
-    "finalSeeding": 9
+    "finalSeeding": 0
   },
   {
     "gameId": 1471,
@@ -16178,7 +16178,7 @@
     "team2": "Alex Milak",
     "team2Score": 155.32,
     "gameType": "R",
-    "finalSeeding": 10
+    "finalSeeding": 0
   },
   {
     "gameId": 1472,
@@ -16189,7 +16189,7 @@
     "team2": "Derek Green",
     "team2Score": 86.56,
     "gameType": "R",
-    "finalSeeding": 11
+    "finalSeeding": 0
   },
   {
     "gameId": 1473,
@@ -16200,7 +16200,7 @@
     "team2": "Rich Stomski",
     "team2Score": 180.46,
     "gameType": "R",
-    "finalSeeding": 12
+    "finalSeeding": 0
   },
   {
     "gameId": 1474,
@@ -16211,7 +16211,7 @@
     "team2": "Eric Lockwood",
     "team2Score": 106.4,
     "gameType": "R",
-    "finalSeeding": 13
+    "finalSeeding": 0
   },
   {
     "gameId": 1475,
@@ -16222,7 +16222,7 @@
     "team2": "Dae Shin",
     "team2Score": 107.24,
     "gameType": "R",
-    "finalSeeding": 14
+    "finalSeeding": 0
   },
   {
     "gameId": 1476,
@@ -16233,6 +16233,61 @@
     "team2": "Kurt Seiser",
     "team2Score": 151.56,
     "gameType": "R",
-    "finalSeeding": 15
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1477,
+    "year": 2026,
+    "week": 12,
+    "team1": "Derek Green",
+    "team1Score": 183.94,
+    "team2": "Wes Archer",
+    "team2Score": 155.54,
+    "gameType": "R",
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1478,
+    "year": 2026,
+    "week": 12,
+    "team1": "Paul Scheidel",
+    "team1Score": 183.62,
+    "team2": "Jon Stomski",
+    "team2Score": 151.34,
+    "gameType": "R",
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1479,
+    "year": 2026,
+    "week": 12,
+    "team1": "Rich Stomski",
+    "team1Score": 114.96,
+    "team2": "Andrew Page",
+    "team2Score": 175.04,
+    "gameType": "R",
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1480,
+    "year": 2026,
+    "week": 12,
+    "team1": "Eric Lockwood",
+    "team1Score": 112.42,
+    "team2": "Alex Milak",
+    "team2Score": 166.02,
+    "gameType": "R",
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1481,
+    "year": 2026,
+    "week": 12,
+    "team1": "Dae Shin",
+    "team1Score": 133.42,
+    "team2": "Kurt Seiser",
+    "team2Score": 123.64,
+    "gameType": "R",
+    "finalSeeding": 0
   }
 ]
