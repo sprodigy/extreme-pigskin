@@ -16289,5 +16289,60 @@
     "team2Score": 123.64,
     "gameType": "R",
     "finalSeeding": 0
+  },
+  {
+    "gameId": 1482,
+    "year": 2026,
+    "week": 13,
+    "team1": "Dae Shin",
+    "team1Score": 74.86,
+    "team2": "Derek Green",
+    "team2Score": 115.48,
+    "gameType": "R",
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1483,
+    "year": 2026,
+    "week": 13,
+    "team1": "Jon Stomski",
+    "team1Score": 88.38,
+    "team2": "Andrew Page",
+    "team2Score": 134.8,
+    "gameType": "R",
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1484,
+    "year": 2026,
+    "week": 13,
+    "team1": "Alex Milak",
+    "team1Score": 148.12,
+    "team2": "Paul Scheidel",
+    "team2Score": 206.62,
+    "gameType": "R",
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1485,
+    "year": 2026,
+    "week": 13,
+    "team1": "Wes Archer",
+    "team1Score": 120.02,
+    "team2": "Rich Stomski",
+    "team2Score": 114.9,
+    "gameType": "R",
+    "finalSeeding": 0
+  },
+  {
+    "gameId": 1486,
+    "year": 2026,
+    "week": 13,
+    "team1": "Kurt Seiser",
+    "team1Score": 93.52,
+    "team2": "Eric Lockwood",
+    "team2Score": 141.36,
+    "gameType": "R",
+    "finalSeeding": 0
   }
 ]
